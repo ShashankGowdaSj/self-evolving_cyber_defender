@@ -39,9 +39,9 @@ except Exception:
 
 # Optional PyTorch DQN
 try:
-    import torch # pyright: ignore[reportMissingImports]
-    import torch.nn as nn # pyright: ignore[reportMissingImports]
-    import torch.optim as optim # pyright: ignore[reportMissingImports]
+    import torch 
+    import torch.nn as nn 
+    import torch.optim as optim 
     HAS_TORCH = True
 except Exception:
     HAS_TORCH = False
